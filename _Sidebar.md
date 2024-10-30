@@ -1,5 +1,7 @@
-Table of Contents
+## Table of Contents
+
 1. [Getting Started](https://github.com/Shravsssss/MovieRecommender/wiki/_new?wiki%5Bname%5D=_Sidebar#getting-started)
+1. [Installation](https://github.com/Shravsssss/MovieRecommender/wiki/_new?wiki%5Bname%5D=_Sidebar#installation)
 1. [Architecture](https://github.com/Shravsssss/MovieRecommender/wiki/_new?wiki%5Bname%5D=_Sidebar#architecture)
 1. [Configuration](https://github.com/Shravsssss/MovieRecommender/wiki/_new?wiki%5Bname%5D=_Sidebar#configuration)
 1. [Database](https://github.com/Shravsssss/MovieRecommender/wiki/_new?wiki%5Bname%5D=_Sidebar#database)
