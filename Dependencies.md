@@ -1,3 +1,5 @@
+## Dependencies
+
 This **Movie Recommender App** requires the following Python libraries:
 
 - **Flask**: Web framework.
