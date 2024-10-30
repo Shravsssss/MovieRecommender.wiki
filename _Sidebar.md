@@ -8,4 +8,5 @@
 1. [Usage](https://github.com/Shravsssss/MovieRecommender/wiki/Usage)
 1. [Dependencies](https://github.com/Shravsssss/MovieRecommender/wiki/Dependencies)
 1. [Contributing](https://github.com/Shravsssss/MovieRecommender/wiki/Contributing)
+1. [Code of Conduct](https://github.com/Shravsssss/MovieRecommender/wiki/Code-of-Conduct)
 1. [License](https://github.com/Shravsssss/MovieRecommender/wiki/License)
