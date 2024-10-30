@@ -1,6 +1,7 @@
 ## Table of Contents
 
 1. [Getting Started](https://github.com/Shravsssss/MovieRecommender/wiki/Getting-Started)
+1. [Installation](https://github.com/Shravsssss/MovieRecommender/wiki/Installation)
 1. [Architecture](https://github.com/Shravsssss/MovieRecommender/wiki/Architecture)
 1. [Configuration](https://github.com/Shravsssss/MovieRecommender/wiki/Configuration)
 1. [Database](https://github.com/Shravsssss/MovieRecommender/wiki/Database)
