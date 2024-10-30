@@ -7,7 +7,7 @@ Before you start using this **App**, ensure you have the following prerequisites
 - **SQLite**: The application uses SQLite as the database for storing user data, watchlists, and recommendations.
 - **API Keys**: You will need API keys from OMDB and TMDB to fetch movie information and streaming details.
 
-### Installation
+## Installation
 
 To install and run this **App**, follow the steps below:
 
