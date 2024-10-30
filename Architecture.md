@@ -1,3 +1,5 @@
+## Architecture
+
 This **Movie Recommender App's** architecture is designed to provide modular functionality for user authentication, movie recommendation, watchlist management, and movie filtering. It uses Flask as the web framework, SQLite for database management, and APIs to fetch real-time movie data.
 
 ### Key Components
