@@ -1,3 +1,5 @@
+# Getting Started
+
 ## Prerequisites
 
 Before you start using this **App**, ensure you have the following prerequisites installed on your system:
