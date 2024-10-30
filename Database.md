@@ -1,3 +1,5 @@
+## Database
+
 The application uses **SQLite** to manage data. The database schema consists of the following tables:
 
 ### User Table
