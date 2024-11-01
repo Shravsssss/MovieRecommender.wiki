@@ -14,23 +14,39 @@ This **Movie Recommender App's** architecture is designed to provide modular fun
 
 ```bash
 
-│
-├── recommenderapp/
-│   ├── app.py                  # Main Flask application
-│   └── templates/              # HTML templates for the front-end
-│       ├── landing_page.html   # Main template structure
-│       ├── login.html          # Login page
-│       ├── register.html       # Registration page
-│       ├── profile.html        # User profile page
-│       ├── watchlist.html      # Watchlist management page
-│       ├── history.html        # Recommendation history page
-│       └── success.html        # Success page
-│   ├── tmdb_utils.py           # Utility functions to fetch movie data from TMDB
-│   ├── search.py               # Search functionality for movie titles
-│   └── filter.py               # Logic for filtering movies by rating or genre
-├── prediction_scripts/         # Movie recommendation logic and collaborative filtering
-│   └── item_based.py           # Item-based collaborative filtering for recommendations
-
-
+├── Code
+│   ├── __init__.py
+│   ├── prediction_scripts
+│   │   └── item_based.py
+│   ├── recommenderapp
+│   │   ├── app.py
+│   │   ├── experiment_results
+│   │   ├── filter.py
+│   │   ├── search.py
+│   │   ├── templates
+│   │   │   ├── history.html
+│   │   │   ├── landing_page.html
+│   │   │   ├── login.html
+│   │   │   ├── profile.html
+│   │   │   ├── register.html
+│   │   │   ├── success.html
+│   │   │   └── watchlist.html
+│   │   └── tmdb_utils.py
+│   └── text based approach
+├── asset
+├── data
+│   ├── movies.csv
+│   └── ratings.csv
+├── requirements.txt
+├── setup.py
+└── test
+    ├── README.md
+    ├── test_authentication.py
+    ├── test_filter.py
+    ├── test_history.py
+    ├── test_movies.py
+    ├── test_search.py
+    ├── test_watchlist.py
+    └── tests.py
 ```
 
