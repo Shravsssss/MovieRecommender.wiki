@@ -1,25 +1,25 @@
-# Unit Testing for StreamR Movie Recommendation System
+# Testing for StreamR Movie Recommendation System
 
-Unit testing plays a critical role in verifying the accuracy and stability of each component within the StreamR movie recommendation system. By isolating individual functions, the unit tests ensure each piece of the system behaves as expected, helping to catch issues early in development.
+Testing plays a critical role in verifying the accuracy and stability of each component within the StreamR movie recommendation system. By isolating individual functions, the tests ensure each piece of the system behaves as expected, helping to catch issues early in development.
 
-## Unit Test Suite Overview
+## Test Suite Overview
 
-The unit tests in StreamR cover a wide range of functionalities, focusing on the following areas:
+The tests in StreamR cover a wide range of functionalities, focusing on the following areas:
 
 - **Recommendation Logic**: Validates that recommendations are correctly generated based on various user preferences.
 - **Data Processing**: Ensures data normalization, standardization, and cleaning functions operate correctly, handling diverse cases, including missing data and special characters.
 - **Error Handling**: Tests that functions handle errors gracefully, providing informative messages and avoiding unexpected crashes.
 - **User Interaction Functions**: Verifies that functions handling user inputs and account preferences work reliably and return expected results.
 
-Each unit test targets specific functionality in isolation, ensuring that each part of the system performs its intended task accurately and consistently.
+Each test targets specific functionality in isolation, ensuring that each part of the system performs its intended task accurately and consistently.
 
-## Unit Test Implementation
+## Test Implementation
 
-The unit tests are implemented using Python's `unittest` framework, providing a structured environment to define and execute individual test cases. Each test function verifies that a specific method or component behaves correctly under both normal and edge-case conditions.
+The tests are implemented using Python's `unittest` framework, providing a structured environment to define and execute individual test cases. Each test function verifies that a specific method or component behaves correctly under both normal and edge-case conditions.
 
-### Example Unit Test Cases
+### Example Test Cases
 
-The following examples illustrate unit tests for key functionalities in the recommendation system.
+The following examples illustrate tests for key functionalities in the recommendation system.
 
 #### 1. Testing the Recommendation Function
 
@@ -106,7 +106,7 @@ if __name__ == "__main__":
     unittest.main()
 ```
 
-## Running Unit Tests
+## Running Tests
 
 To execute the unit test suite, navigate to the project's root directory and run the following command:
 
@@ -116,9 +116,9 @@ python -m unittest discover -s test -p "*.py"
 
 This command discovers and executes all test cases within the `test` directory, allowing for automated and efficient testing of each system component.
 
-## Contributions to Unit Testing
+## Contributions to Testing
 
-Expanding the unit test suite is encouraged. When adding new features or refactoring existing ones, ensure that unit tests are updated or added to verify functionality. Detailed test cases enhance reliability and ease future maintenance.
+Expanding the test suite is encouraged. When adding new features or refactoring existing ones, ensure that tests are updated or added to verify functionality. Detailed test cases enhance reliability and ease future maintenance.
 
 For more information on contributing to the test suite, refer to the project's [testing code](https://github.com/Shravsssss/MovieRecommender/tree/tests/test).
 
