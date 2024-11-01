@@ -397,8 +397,7 @@ POST /feedback
 Content-Type: application/json
 
 {
-  "recommendation_quality": "Excellent",
-  "suggestions": "Add more filtering options."
+  "Feedback": "Like",
 }
 ```
 
