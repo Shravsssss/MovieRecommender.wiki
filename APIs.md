@@ -18,7 +18,7 @@ http://localhost:5000/
 
 ## Authentication-Related APIs
 
-### 1. **User Registration**
+### 1. **User Registration** ([Check How](https://youtu.be/GUUMnFUzp-w))
 
 **Endpoint**: `/register`  
 **Method**: `POST`  
@@ -38,9 +38,10 @@ username=johndoe&email=johndoe@email.com&password=password123
 - **Success**: Redirects to the landing page.
 - **Error**: Error message if the username or email is already registered.
 
+
 ---
 
-### 2. **User Login**
+### 2. **User Login** ([Check How](https://youtu.be/PVrQuKWfst4?si=JpPXRERkYWZlAyd7))
 
 **Endpoint**: `/login`  
 **Method**: `POST`  
@@ -62,7 +63,7 @@ username=johndoe&password=password123
 
 ---
 
-### 3. **User Logout**
+### 3. **User Logout** ([Check How](https://youtu.be/6aJ3IicoWDU?si=1kqmVyAZvyrULTUH))
 
 **Endpoint**: `/logout`  
 **Method**: `GET`  
@@ -82,7 +83,7 @@ GET /logout
 
 ## Profile Management APIs
 
-### 4. **User Profile**
+### 4. **User Profile** ([Check How](https://youtu.be/ywUdCgh7Sek?si=XH7iyI9ItVSYaM0v))
 
 **Endpoint**: `/profile`  
 **Method**: `GET`  
@@ -100,7 +101,7 @@ GET /profile
 
 ---
 
-### 5. **Edit Profile**
+### 5. **Edit Profile** ([Check How](https://youtu.be/ip96yPnZwo4?si=qnqhaa0MkQwITRL3))
 
 **Endpoint**: `/edit_profile`  
 **Method**: `POST`  
@@ -121,7 +122,7 @@ favorite_genres=Action,Comedy
 
 ---
 
-### 6. **Change Password**
+### 6. **Change Password** ([Check How](https://youtu.be/B_Wzp6jgm5w?si=cchPsuO9XSAgYKqE))
 
 **Endpoint**: `/change_password`  
 **Method**: `POST`  
@@ -145,7 +146,7 @@ current_password=oldpassword&new_password=newpassword123
 
 ## Movie Recommendation APIs
 
-### 7. **Generate Recommendations**
+### 7. **Generate Recommendations** ([Check How](https://youtu.be/X8hLh1CaYps?si=Q55icnqodyKfoo25))
 
 **Endpoint**: `/predict`  
 **Method**: `POST`  
@@ -171,7 +172,7 @@ Content-Type: application/json
     "Interstellar-r": "8.6",
     "Interstellar-g": "Adventure, Drama, Sci-Fi",
     "Interstellar-p": "https://image.posterlink.com",
-    "Interstellar-c": "Amazing visuals and storyline",
+    "Interstellar-c": "Adam: Amazing visuals and storyline",
     "Interstellar-s": "Netflix, Amazon Prime"
   }
 }
@@ -181,7 +182,7 @@ Content-Type: application/json
 
 ## Watchlist APIs
 
-### 8. **View Watchlist**
+### 8. **View Watchlist** ([Check How](https://youtu.be/xAmaXQewnKg?si=E5p7olcdBR5LERfz))
 
 **Endpoint**: `/watchlist`  
 **Method**: `GET`  
@@ -199,7 +200,7 @@ GET /watchlist
 
 ---
 
-### 9. **Add to Watchlist**
+### 9. **Add to Watchlist** ([Check How](https://youtu.be/rlEytmOOdZg?si=IGLosCw3I-n3UGli))
 
 **Endpoint**: `/add_to_watchlist`  
 **Method**: `POST`  
@@ -221,7 +222,7 @@ movie_title=Inception&imdb_rating=8.8
 
 ---
 
-### 10. **Remove from Watchlist**
+### 10. **Remove from Watchlist** ([Check How](https://youtu.be/pCUIVV0XAKw?si=wf1spIe-259X9CDq))
 
 **Endpoint**: `/remove_from_watchlist/<int:movie_id>`  
 **Method**: `POST`  
@@ -242,7 +243,7 @@ POST /remove_from_watchlist/1
 
 ## Search and Filtering APIs
 
-### 11. **Search Movies**
+### 11. **Search Movies** ([Check How](https://youtu.be/Jbptyou84O8?si=tQnNJOmIOtOxGqD4))
 
 **Endpoint**: `/search`  
 **Method**: `POST`  
@@ -269,7 +270,7 @@ q=Inception
 
 ---
 
-### 12. **Filter by Rating**
+### 12. **Filter by Rating** ([Check How](https://youtu.be/zfNMT8Cd5KM?si=hN_bPFb13fq45rXQ))
 
 **Endpoint**: `/ratingfilter`  
 **Method**: `POST`  
@@ -294,7 +295,7 @@ rating=8.0
 
 ---
 
-### 13. **Filter by Genre**
+### 13. **Filter by Genre** ([Check How](https://youtu.be/aU3WTHbDBTs?si=u2agn_t--kZj3ZOg))
 
 **Endpoint**: `/genrefilter`  
 **Method**: `POST`  
@@ -321,7 +322,7 @@ genres=Action,Drama
 
 ## External Movie Information APIs
 
-### 14. **Get Movie Reviews**
+### 14. **Get Movie Reviews** ([Check How](https://youtu.be/GfSR-M-k7Vg?si=EsBRazYxiSuodgkH))
 
 **Endpoint**: `/get_reviews/<movie_title>`  
 **Method**: `GET`  
@@ -352,7 +353,7 @@ GET /get_reviews/Inception
 
 ---
 
-### 15. **Get Streaming Platforms**
+### 15. **Get Streaming Platforms** ([Check How](https://youtu.be/gaXv9p22zog))
 
 **Endpoint**: `/get_streaming_platforms/<movie_title>`  
 **Method**: `GET`  
@@ -383,7 +384,7 @@ GET /get_streaming_platforms/Inception
 
 ## Feedback API
 
-### 16. **Submit Feedback**
+### 16. **Submit Feedback** ([Check How](https://youtu.be/DFqSByv5CV8))
 
 **Endpoint**: `/feedback`  
 **Method**: `POST`  
@@ -405,23 +406,4 @@ Content-Type: application/json
 
 - **Success**: Saves feedback and returns the same data.
 
----
-
-## Success API
-
-### 17. **Success Page**
-
-**Endpoint**: `/success`  
-**Method**: `GET`  
-**Description**: Renders a success page after completing an operation.
-
-#### Request Example:
-
-```bash
-GET /success
-```
-
-#### Response:
-
-- **Success**: Displays a success message.
 
