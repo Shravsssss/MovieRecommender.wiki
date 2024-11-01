@@ -6,6 +6,7 @@
 1. [Configuration](https://github.com/Shravsssss/MovieRecommender/wiki/Configuration)
 1. [Database](https://github.com/Shravsssss/MovieRecommender/wiki/Database)
 1. [APIs](https://github.com/Shravsssss/MovieRecommender/wiki/Apis)
+1. [Testing](https://github.com/Shravsssss/MovieRecommender/wiki/Testing)
 1. [Usage](https://github.com/Shravsssss/MovieRecommender/wiki/Usage)
 1. [Dependencies](https://github.com/Shravsssss/MovieRecommender/wiki/Dependencies)
 1. [Contributing](https://github.com/Shravsssss/MovieRecommender/wiki/Contributing)
